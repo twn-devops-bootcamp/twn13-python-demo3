@@ -8,7 +8,7 @@ def days_to_units(num_of_days):
 
 def validate_and_execute():
     try:
-        user_input_number = int(user_input)
+        user_input_number = int(num_of_days)
         if user_input_number > 0:
             calculated_value = days_to_units(user_input_number)
             print(calculated_value)
@@ -22,5 +22,6 @@ def validate_and_execute():
 
 user_input = ""
 while user_input != "exit":
-    user_input = input("Hey user, enter number of days to convert to hours!")
-    validate_and_execute()
+    user_input = input("Hey user, enter number of days as a comma separated value and I will convert it to hours!")
+    for num_of_days in user_input.split(","):
+        validate_and_execute()
