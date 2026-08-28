@@ -20,5 +20,7 @@ def validate_and_execute():
         print("Invalid input!!!!!")
 
 
-user_input = input("Hey user, enter number of days to convert to hours!")
-validate_and_execute()
+user_input = ""
+while user_input != "exit":
+    user_input = input("Hey user, enter number of days to convert to hours!")
+    validate_and_execute()
